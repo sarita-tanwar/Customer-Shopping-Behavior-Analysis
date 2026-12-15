@@ -2,7 +2,9 @@
 
 An end-to-end data analytics project that uses **Python**, **PostgreSQL** and **Power BI** to analyze customer shopping behavior and turn it into business insights.
 
-![Customer Shopping Behavior Dashboard](images/dashboard.png)
+![Customer Shopping Behavior Dashboard](Customer%20Behaviour%20Dashboard.png)
+
+[View the full dashboard image](https://github.com/sarita-tanwar/Customer-Shopping-Behavior-Analysis/blob/main/Customer%20Behaviour%20Dashboard.png)
 
 ## Overview
 A retail company wants to understand how customer demographics, product preferences, discounts, shipping methods, reviews and subscription status relate to purchasing behavior and revenue.
@@ -64,6 +66,8 @@ A retail company wants to understand how customer demographics, product preferen
 - Wrote the project report with findings and recommendations
 
 ## Dashboard
+[View the dashboard image](https://github.com/sarita-tanwar/Customer-Shopping-Behavior-Analysis/blob/main/Customer%20Behaviour%20Dashboard.png)
+
 **KPIs:** Total Customers, Total Revenue, Average Purchase Amount, Average Review Rating
 
 **Visuals:**
