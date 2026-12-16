@@ -2,7 +2,8 @@
 
 An end-to-end data analytics project that uses **Python**, **PostgreSQL** and **Power BI** to analyze customer shopping behavior and turn it into business insights.
 
-![Customer Shopping Behavior Dashboard](Customer%20Behaviour%20Dashboard.png)
+![Customer Shopping Behavior Dashboard](<img width="913" height="513" alt="Customer Behaviour Dashboard" src="https://github.com/user-attachments/assets/a60d49c5-3deb-4760-aeeb-777fe98960cf" />
+)
 
 [View the full dashboard image](https://github.com/sarita-tanwar/Customer-Shopping-Behavior-Analysis/blob/main/Customer%20Behaviour%20Dashboard.png)
 
